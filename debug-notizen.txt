@@ -1,0 +1,7 @@
+Die Logs „Gesuchte ID“ und „Ergebnis der Suche“ haben mir geholfen, den Ablauf zu verstehen.
+
+Bei einer gültigen ID wurde die passende Bestellung zurückgegeben und formatiert.
+
+Bei der ungültigen ID 10 war das Ergebnis undefined. Danach wurde die Meldung „Keine Bestellung gefunden“ ausgegeben.
+
+Mit node --check app.js habe ich die Syntax geprüft. Es wurden keine Fehler gefunden.

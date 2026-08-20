@@ -1,0 +1,7 @@
+Zuerst wurden die normalen console.log-Ausgaben ausgeführt.
+
+Die Ausgabe des zweiten Timers erschien nach 500 Millisekunden. Die Antwort der Bestellsuche erschien später, weil ihre Verzögerung 1500 Millisekunden beträgt.
+
+Das zeigt, dass Node.js beim Start eines Timers nicht wartet, sondern den weiteren Code ausführt. Wenn ein Timer fertig ist, wird seine Callback-Funktion später ausgeführt.
+
+Asynchrone Verarbeitung ist im Backend nützlich, weil das Programm während einer Datenbank- oder API-Anfrage weiterarbeiten kann. Dadurch blockiert eine langsame Operation nicht das ganze Programm.
